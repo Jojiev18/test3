@@ -546,3 +546,11 @@ footer h2 { margin: 0; color: #88631e; font: italic 500 2rem var(--serif); }
   .petal { display: none; }
   .search-focus-line, .toggle-track::after { transition: none; }
 }
+
+/* Mobile only: align the body of "Jojie" with the center line. */
+@media (max-width: 620px) {
+  #page-title > .couple-name:first-child {
+    position: relative;
+    left: -0.15em;
+  }
+}
